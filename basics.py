@@ -105,3 +105,52 @@ x, y = 1,2 # unpacking
 print(f"tuples unpacked val:{x} and{y}");
 
 #twoval[0] = 1; # Not allowed:immutable
+
+# Dictonary
+print("Starting Dict");
+di ={}; #Empty declartion of a dictonary
+
+di = {
+    "Che":1,
+    "Ak":2,
+    "P":3
+};
+print(f"printing {di['Che']},{di['Ak']},{di['P']}");
+di["Che"] = 7; # Key is case sensitive
+print(f"printing after update {di['Che']},{di['Ak']},{di['P']}");
+if("Che" in di):
+    print("Yes, able to find that this key exist in dict");
+
+# Accesing dictonary elements using loops
+for key,value in di.items():
+    print(key,value);
+    
+print(di.get("Che"));
+print(di.get("P",0));
+print(di.get("A",0)); # 0 is fall back value
+
+# Sets
+print("Starting sets");
+s1 = set(); # Empty declartion of a set
+s = {1,2,3,4}; # since right side is {} it is telling that this will be set only
+j = {6,4,8};
+print(f"Intersect:{s & j}");
+print(f"Union:{s | j}"); # 4 will come only one time
+print(f"Except:{s - j}");
+s.add(1); #  since already exist nothing will change
+s.add(78);
+#s[0] = 12; # MUTUABLE but use add or append function
+print(f"printing set: {s}");
+
+# Strings
+print("Starting strings");
+s = "        cheTan batra        "
+print(f"before strip, the original one:{s}");
+x = s.strip();
+print(f"after strip, the new one:{x}");
+t = s[::-1];
+print(f"Reverse string of s: {t}");
+print(f"Uppder: {s.upper()}, lower:{s.lower()}");
+print(s);
+x = s.replace("batra", "Ak");
+print(x);
