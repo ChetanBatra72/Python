@@ -99,9 +99,9 @@ lst.append(7);
 lst.remove("CB");
 for x in lst:
     print(x);
-
+#Tuples
 twoval = (1,2);
-x, y = 1,2 # unpacking
+x, y = twoval # unpacking
 print(f"tuples unpacked val:{x} and{y}");
 
 #twoval[0] = 1; # Not allowed:immutable
@@ -154,3 +154,5 @@ print(f"Uppder: {s.upper()}, lower:{s.lower()}");
 print(s);
 x = s.replace("batra", "Ak");
 print(x);
+
+
