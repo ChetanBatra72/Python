@@ -155,4 +155,15 @@ print(s);
 x = s.replace("batra", "Ak");
 print(x);
 
+#Slicing
+l = [11,12,13,14,15];
+print(f"slicing start and end(which is not included):{l[1:2]}");
+print(f"only end(which is not included):{l[:2]}");
+print(f"slicing from back:{l[-2:]}");
+print(f"reverse:{l[::-1]}");
 
+#Comprehensions : Shorter way of writing some logic
+li = [1,2,3,4];
+ans = [x*x for x in li]; # squaring the list and storing it in ans
+ans1 = [x+3 for x in li if x > 2];
+print(f"Checking ans: Square{ans} and sum{ans1}");
