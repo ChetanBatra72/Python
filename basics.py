@@ -162,7 +162,7 @@ print(f"only end(which is not included):{l[:2]}");
 print(f"slicing from back:{l[-2:]}");
 print(f"reverse:{l[::-1]}");
 
-#Comprehensions : Shorter way of writing some logic
+# : Shorter way of writing some logic
 li = [1,2,3,4];
 ans = [x*x for x in li]; # squaring the list and storing it in ans
 ans1 = [x+3 for x in li if x > 2];
